@@ -87,6 +87,7 @@ In general:
 The radar graph:
 
  - Must be capable of visualising up to 8 outcome session results in a radar graph visualisation
+ - Should expect between 3 and 10 outcomes
  - By default, should display the 8 most recent outcome sessions
  - Must be capable of handling situations where some outcome scores are not present in certain sessions
  - For each dimension, the radar graph should present the outcome name
